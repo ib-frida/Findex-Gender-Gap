@@ -1,4 +1,4 @@
-# Scoping: who is still left out of the financial system, and does the gender gap look the same everywhere?
+# Scoping: financial exclusion and the gender gap in account ownership
 
 Frida Ibarra, 18 December 2026. **Status: approach A chosen, see [design.md](design.md). Analysis done since, see [Report.md](Report.md).**
 

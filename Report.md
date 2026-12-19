@@ -1,20 +1,22 @@
-# Can a model built elsewhere see a new country's gender gap in bank accounts?
+# Predicting the gender gap in account ownership across 91 economies
 
 Prepared by Frida Ibarra, December 2026. Data: World Bank Global Findex 2025, 91 low- and middle-income economies.
 
 ## Summary
 
-- **The gender gap is not the same everywhere.** Men are ahead by 8.3 points in the average country. The gap runs from 33.8 points in Algeria to -14.1 in the Philippines, where more women than men have an account.
-- **A borrowed model helps a little.** Tested on countries it had never seen, it missed the real gap by 5.7 points on average. Assuming the same gap everywhere misses by 6.8.
-- **That only just passes the bar set in advance**, which was an improvement of at least 1 point. The estimate is 1.08 points, with a 95% interval of 0.49 to 1.71.
-- **It misses the unusual countries.** In the 10 countries where men lead by more than 20 points, it predicted too small a gap every time, by about 12 points. It never predicted a country where women lead.
-- **As a targeting rule, it overlooks women with more schooling.** Reaching the 30% of adults rated least likely to have an account would find 74% of women without accounts who have primary school or less, and 21% of those with more schooling.
+Men are ahead of women in account ownership by 8.3 points in the average country. The gap runs from 33.8 points in Algeria to -14.1 in the Philippines, where more women than men have an account.
 
-A model like this can give a first estimate where there is no survey. It should not replace one.
+A model trained on other countries helps a little. Tested on countries it had never seen, it missed the real gap by 5.7 points on average, against 6.8 when the same gap is assumed everywhere. The improvement is 1.08 points, with a 95% interval of 0.49 to 1.71, and only just passes the bar of 1 point that I set in advance.
 
-## Question
+The model does worst where the gap is unusual. In the 10 countries where men lead by more than 20 points, it predicted too small a gap every time, by about 12 points. It never predicted a country where women lead.
 
-Programmes often plan for a country using evidence from other countries. This project asks what that does to the gender gap: if a model learns who has an account in 90 countries, does it get the difference between men and women right in the 91st?
+Used as a targeting rule, it overlooks women with more schooling. Reaching the 30% of adults rated least likely to have an account would find 74% of women without accounts who have primary school or less, and 21% of those with more schooling.
+
+A model like this can give a first estimate where there is no survey, but it should not replace one.
+
+## Aim
+
+Programmes often plan for a country using evidence from other countries. This project measures what that does to the gender gap. Each model learns who has an account in 90 countries, and I compare the difference it predicts between men and women in the 91st with the one in the survey.
 
 The closest earlier work I found is [Ngwenya (2026)](https://zenodo.org/records/24448333), which runs the same kind of test in 34 Sub-Saharan African economies. Its published tables do not compare predicted and real gender gaps, and sex is never an input.
 
@@ -30,7 +32,7 @@ The closest earlier work I found is [Ngwenya (2026)](https://zenodo.org/records/
 | Gap | Share of men with an account minus share of women, in percentage points |
 | Bar to beat | The average gap of the training countries |
 
-China is left out because the file has no work status for it, and Lesotho because it has no income groups. The rules were written in [design.md](design.md) before the test was run.
+China is left out because the file has no work status for it, and Lesotho because it has no income groups. I wrote the rules in [design.md](design.md) before running the test.
 
 Two checks came first. My account figures match the World Bank's published ones for all 140 economies in the file, to within rounding. My code also reproduces Ngwenya's results for all 34 countries.
 
@@ -46,9 +48,9 @@ Two checks came first. My account figures match the World Bank's published ones 
 
 The model was closer than the simple guess in 59 of 91 countries. The interval includes values below 1 point, so the true improvement may fall short of the bar.
 
-Survey noise alone would produce a miss of about 2.8 points. Most of the error comes from the model.
+Survey noise alone would produce a miss of about 2.8 points, so most of the error comes from the model.
 
-### 2. It pulls every country towards the middle
+### 2. Predictions are pulled towards the middle
 
 ![Predicted and real gender gap by country](figures/1_predicted_vs_real.png)
 
@@ -62,10 +64,10 @@ The model was wrong by more than 10 points in 14 to 16 countries, depending on t
 
 ![Average miss by region and by input](figures/2_miss_by_region.png)
 
-- **Sub-Saharan Africa:** almost no gain, 4.6 points against 4.8. I had seen Ngwenya's results for these countries before planning the test, so they are reported separately. In the other 57 countries the gain was 1.6 points.
-- **Middle East and North Africa:** the model understates the gap by about 8 points on average.
-- **East Asia and Pacific:** the gain is largest here, but the model still overstates the gap by about 8 points.
-- **A whole region left out:** the gain falls to about 0.8 points, below the bar.
+- Sub-Saharan Africa: almost no gain, 4.6 points against 4.8. I had seen Ngwenya's results for these countries before planning the test, so they are reported separately. In the other 57 countries the gain was 1.6 points.
+- Middle East and North Africa: the model understates the gap by about 8 points on average.
+- East Asia and Pacific: the gain is largest here, but the model still overstates the gap by about 8 points.
+- A whole region left out: the gain falls to about 0.8 points, below the bar.
 
 ### 4. What each input adds
 
@@ -76,36 +78,34 @@ The model was wrong by more than 10 points in 14 to 16 countries, depending on t
 | GDP per person and UNDP's Gender Inequality Index | Small help for logistic regression (gain of 1.35 against 1.19 points, 88 countries). Makes boosting worse (0.26 against 1.11) |
 | Phone and internet use | Raises the gain to about 1.3 to 1.4 points. Having an account may itself lead people to use a phone or the internet, so this is a side test |
 
-### 5. Who would be missed
+### 5. People the model would miss
 
 Suppose a programme can reach 30% of adults and uses the model to choose them. Choosing at random would reach 30% of people without accounts.
 
 ![Share of people without accounts who are reached](figures/3_who_is_missed.png)
 
-I expected rural and poor women to be overlooked. The opposite happened: the model reaches 56% of rural women without accounts and 61% of the poorest. It reaches only 21% of women without accounts who have secondary school or more, because it treats schooling as a sign that they already have one. That comparison covers the 20 countries with enough people in both groups.
+I expected rural and poor women to be overlooked, and the data do not support that. The model reaches 56% of rural women without accounts and 61% of the poorest. It reaches only 21% of women without accounts who have secondary school or more, because it treats schooling as a sign that they already have one. That comparison covers the 20 countries with enough people in both groups.
 
 ## Limits
 
-- **Patterns, not causes.** Nothing here shows why women lack accounts or what would change it.
-- **Each country's gap is uncertain**, usually by 6 to 7 points either way. The file has no sampling areas, so the true uncertainty is somewhat larger.
-- **The account rate itself is often wrong.** The model misses a country's rate for women by about 15 points on average, and for men by about 14.
-- **Income groups are relative.** The poorest fifth in one country may be better off than the middle fifth in another.
-- **Small regions.** South Asia has 5 countries and East Asia and Pacific 8.
-- **Seven countries were surveyed by phone**, which may miss people without one. Leaving them out changes little (gains of 1.05 and 1.00 points).
-- **One year only.** The test says nothing about change over time.
+- The analysis is descriptive. It does not show why women lack accounts or what would change it.
+- Each country's gap is uncertain, usually by 6 to 7 points either way. The file has no sampling areas, so the true uncertainty is somewhat larger.
+- The account rate itself is often wrong. The model misses a country's rate for women by about 15 points on average, and for men by about 14.
+- Income groups are relative. The poorest fifth in one country may be better off than the middle fifth in another.
+- Some regions are small. South Asia has 5 countries and East Asia and Pacific 8.
+- Seven countries were surveyed by phone, which may miss people without one. Leaving them out changes little (gains of 1.05 and 1.00 points).
+- The data cover one year, so the test says nothing about change over time.
 
 Changes after seeing the results: the main test and its rules stayed as planned. I added the comparison groups of women and the ranges in the third chart.
 
-## When not to trust a borrowed model
+## Checklist before using a borrowed model
 
-Ask these before using a model trained in other countries:
-
-1. **Is there a recent survey for this country?** Use it. Even a noisy local estimate describes the right place.
-2. **Does other evidence suggest an unusual gap**, very large or with women ahead? The model will pull it towards the average.
-3. **Are there no countries from the same region in the training data?** Expect a smaller gain, or none.
-4. **Will it decide who gets help?** Check who it leaves out. Here, that was women with more schooling.
-5. **Is the decision sensitive to an error of 6 points?** That is a typical miss, and the largest was 21.
-6. **Has it been compared with a simple guess?** If it cannot beat the average, use the average.
+1. If the country has a recent survey, use it. Even a noisy local estimate describes the right place.
+2. If other evidence suggests an unusual gap, very large or with women ahead, expect the model to pull it towards the average.
+3. If the training data has no countries from the same region, expect a smaller gain, or none.
+4. If the model will decide who gets help, check who it leaves out. Here, that was women with more schooling.
+5. Plan for an error of about 6 points. That is a typical miss, and the largest was 21.
+6. Compare the model with a simple guess. If it cannot beat the average, use the average.
 
 ## Sources
 

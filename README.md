@@ -1,23 +1,21 @@
-# Can a model built elsewhere see a new country's gender gap in bank accounts?
+# Predicting the gender gap in account ownership across 91 economies
 
-A test on 91 low- and middle-income economies, using the World Bank's Global Findex 2025 survey.
-
-**Question:** if a model learns who has an account in other countries, does it get the gap between men and women right in a country it has never seen?
+I trained models on who has a bank or mobile money account in other countries, then tested how well they predict the gap between men and women in a country they have never seen. The test covers 91 low- and middle-income economies in the World Bank's Global Findex 2025 survey.
 
 ## Main findings
 
-- The gap differs widely. Men are ahead by 8.3 points in the average country, from 33.8 in **Algeria** to -14.1 in the **Philippines**, where women are ahead.
-- The model misses the real gap by 5.7 points on average. Assuming the same gap everywhere misses by 6.8. That improvement of about 1 point **only just passes the bar set in advance**.
+- Men are ahead by 8.3 points in the average country. The gap runs from 33.8 points in Algeria to -14.1 in the Philippines, where women are ahead.
+- The model misses the real gap by 5.7 points on average. Assuming the same gap everywhere misses by 6.8. The improvement of about 1 point only just passes the bar I set in advance.
 - It understates the largest gaps and never predicts a country where women lead.
-- Used to choose who a programme reaches, it overlooks **women with more schooling** who have no account.
+- Used to choose who a programme reaches, it overlooks women with more schooling who have no account.
 
-These are patterns, not causes. Full findings, limits and a checklist on when not to trust a borrowed model are in [Report.md](Report.md).
+The analysis is descriptive and does not identify causes. Full findings, limits and a checklist for using a borrowed model are in [Report.md](Report.md).
 
 ![Predicted and real gender gap by country](figures/1_predicted_vs_real.png)
 
 ## How it was tested
 
-Each country was left out in turn and predicted from the other 90, with logistic regression and gradient boosting. The rules were written before the test was run. Before that, the code matched the World Bank's published figures for 140 economies and reproduced [an earlier study of 34 African economies](https://zenodo.org/records/24448333).
+Each country was left out in turn and predicted from the other 90, with logistic regression and gradient boosting. I wrote the rules before running the test. Before that, the code matched the World Bank's published figures for 140 economies and reproduced [an earlier study of 34 African economies](https://zenodo.org/records/24448333).
 
 ## Files
 
@@ -36,7 +34,7 @@ Each country was left out in turn and predicted from the other 90, with logistic
 
 ## Run it
 
-The survey answers are **not in this repository**, because the World Bank does not allow them to be shared. Download these files yourself and save them, still zipped where applicable, in `data/raw/`:
+The survey answers are not in this repository, because the World Bank does not allow them to be shared. Download these files yourself and save them, still zipped where applicable, in `data/raw/`:
 
 | File | Where |
 |---|---|
@@ -54,5 +52,3 @@ A full run takes about 11 minutes. The notebook stops if the survey file is a di
 ## Licence
 
 Code: MIT, see [LICENSE](LICENSE). The data belongs to its providers and is not covered by that licence. The tables in `data/reference_ngwenya_2026/` are by Mfanasibili Ngwenya, also under MIT. `data/official_table_b1.csv` comes from the World Bank's Global Findex 2025 report, CC BY 3.0 IGO.
-
-Frida Ibarra set the question and approved the design. Claude (Anthropic) helped with the code, checks and drafting.

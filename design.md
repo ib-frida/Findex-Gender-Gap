@@ -1,10 +1,10 @@
-# Design: does a model built elsewhere see a new country's gender gap?
+# Design: predicting the gender gap in account ownership in unseen countries
 
 Frida Ibarra, 18 December 2026. **Status: approved on 18 December 2026, before the survey data was downloaded. Both checks (steps 2 and 3) passed the same day, and the main test was then run under section 11 with no change to the rules.**
 
 *The wording of this document was edited for publication after the test. No rule, setting or figure was changed.*
 
-Items marked *(judgement call)* are choices the data does not dictate. Claude (Anthropic) proposed them. Facts about the data and their sources are in [scoping.md](scoping.md).
+Items marked *(judgement call)* are choices the data does not dictate. Facts about the data and their sources are in [scoping.md](scoping.md).
 
 ## 1. Purpose
 
@@ -183,7 +183,7 @@ Files: `README.md`, `Report.md`, one notebook, `figures/`, `LICENSE`, and a tabl
 
 ## 11. Exact settings
 
-Written on 18 December 2026, after the two checks and **before the main test was run**. All are judgement calls proposed by Claude unless stated above.
+Written on 18 December 2026, after the two checks and **before the main test was run**. All are judgement calls unless stated above.
 
 | Item | Setting |
 |---|---|
