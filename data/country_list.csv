@@ -1,0 +1,141 @@
+iso3,economy,region,adults,status,national_facts_2023
+LSO,Lesotho,Sub-Saharan Africa (excluding high income),1020,dropped: no income group,yes
+CHN,China,East Asia & Pacific (excluding high income),4020,dropped: no work status,yes
+KHM,Cambodia,East Asia & Pacific (excluding high income),1000,kept,yes
+IDN,Indonesia,East Asia & Pacific (excluding high income),1068,kept,yes
+LAO,Lao PDR,East Asia & Pacific (excluding high income),1000,kept,yes
+MYS,Malaysia,East Asia & Pacific (excluding high income),1000,kept,yes
+MNG,Mongolia,East Asia & Pacific (excluding high income),1000,kept,yes
+PHL,Philippines,East Asia & Pacific (excluding high income),1000,kept,yes
+THA,Thailand,East Asia & Pacific (excluding high income),1000,kept,yes
+VNM,Viet Nam,East Asia & Pacific (excluding high income),1000,kept,yes
+ALB,Albania,Europe & Central Asia (excluding high income),1000,kept,yes
+ARM,Armenia,Europe & Central Asia (excluding high income),1000,kept,yes
+AZE,Azerbaijan,Europe & Central Asia (excluding high income),1000,kept,yes
+BIH,Bosnia and Herzegovina,Europe & Central Asia (excluding high income),1000,kept,yes
+BGR,Bulgaria,Europe & Central Asia (excluding high income),1000,kept,yes
+GEO,Georgia,Europe & Central Asia (excluding high income),1000,kept,yes
+KAZ,Kazakhstan,Europe & Central Asia (excluding high income),1000,kept,yes
+XKX,Kosovo,Europe & Central Asia (excluding high income),1000,kept,no
+KGZ,Kyrgyz Republic,Europe & Central Asia (excluding high income),1000,kept,yes
+MDA,Moldova,Europe & Central Asia (excluding high income),1000,kept,yes
+MNE,Montenegro,Europe & Central Asia (excluding high income),1000,kept,yes
+MKD,North Macedonia,Europe & Central Asia (excluding high income),1000,kept,yes
+RUS,Russian Federation,Europe & Central Asia (excluding high income),1000,kept,yes
+SRB,Serbia,Europe & Central Asia (excluding high income),1000,kept,yes
+TJK,Tajikistan,Europe & Central Asia (excluding high income),1000,kept,yes
+TUR,Turkiye,Europe & Central Asia (excluding high income),1000,kept,yes
+UKR,Ukraine,Europe & Central Asia (excluding high income),1000,kept,yes
+UZB,Uzbekistan,Europe & Central Asia (excluding high income),1000,kept,yes
+ARG,Argentina,Latin America & Caribbean (excluding high income),1000,kept,yes
+BLZ,Belize,Latin America & Caribbean (excluding high income),509,kept,yes
+BOL,Bolivia,Latin America & Caribbean (excluding high income),1000,kept,yes
+BRA,Brazil,Latin America & Caribbean (excluding high income),1000,kept,yes
+COL,Colombia,Latin America & Caribbean (excluding high income),1000,kept,yes
+CRI,Costa Rica,Latin America & Caribbean (excluding high income),1003,kept,yes
+DOM,Dominican Republic,Latin America & Caribbean (excluding high income),1000,kept,yes
+ECU,Ecuador,Latin America & Caribbean (excluding high income),1000,kept,yes
+SLV,El Salvador,Latin America & Caribbean (excluding high income),1000,kept,yes
+GTM,Guatemala,Latin America & Caribbean (excluding high income),1000,kept,yes
+HND,Honduras,Latin America & Caribbean (excluding high income),1004,kept,yes
+MEX,Mexico,Latin America & Caribbean (excluding high income),1050,kept,yes
+NIC,Nicaragua,Latin America & Caribbean (excluding high income),1130,kept,yes
+PRY,Paraguay,Latin America & Caribbean (excluding high income),1000,kept,yes
+PER,Peru,Latin America & Caribbean (excluding high income),1000,kept,yes
+VEN,"Venezuela, RB",Latin America & Caribbean (excluding high income),1000,kept,no
+DZA,Algeria,Middle East & North Africa (excluding high income),1007,kept,yes
+EGY,"Egypt, Arab Rep.",Middle East & North Africa (excluding high income),1001,kept,yes
+IRN,"Iran, Islamic Rep.",Middle East & North Africa (excluding high income),1008,kept,yes
+IRQ,Iraq,Middle East & North Africa (excluding high income),1000,kept,yes
+JOR,Jordan,Middle East & North Africa (excluding high income),1006,kept,yes
+LBN,Lebanon,Middle East & North Africa (excluding high income),1010,kept,yes
+LBY,Libya,Middle East & North Africa (excluding high income),1000,kept,yes
+MAR,Morocco,Middle East & North Africa (excluding high income),1014,kept,yes
+TUN,Tunisia,Middle East & North Africa (excluding high income),1000,kept,yes
+PSE,West Bank and Gaza,Middle East & North Africa (excluding high income),1000,kept,no
+BGD,Bangladesh,South Asia,1000,kept,yes
+IND,India,South Asia,3000,kept,yes
+NPL,Nepal,South Asia,1000,kept,yes
+PAK,Pakistan,South Asia,1000,kept,yes
+LKA,Sri Lanka,South Asia,1000,kept,yes
+BEN,Benin,Sub-Saharan Africa (excluding high income),1000,kept,yes
+BWA,Botswana,Sub-Saharan Africa (excluding high income),1000,kept,yes
+BFA,Burkina Faso,Sub-Saharan Africa (excluding high income),1000,kept,yes
+CMR,Cameroon,Sub-Saharan Africa (excluding high income),1000,kept,yes
+TCD,Chad,Sub-Saharan Africa (excluding high income),1000,kept,yes
+COM,Comoros,Sub-Saharan Africa (excluding high income),1000,kept,yes
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa (excluding high income),1000,kept,yes
+COG,"Congo, Rep.",Sub-Saharan Africa (excluding high income),1000,kept,yes
+CIV,Cote d'Ivoire,Sub-Saharan Africa (excluding high income),1000,kept,yes
+SWZ,Eswatini,Sub-Saharan Africa (excluding high income),1051,kept,yes
+ETH,Ethiopia,Sub-Saharan Africa (excluding high income),1001,kept,yes
+GAB,Gabon,Sub-Saharan Africa (excluding high income),1000,kept,yes
+GMB,"Gambia, The",Sub-Saharan Africa (excluding high income),1008,kept,yes
+GHA,Ghana,Sub-Saharan Africa (excluding high income),1000,kept,yes
+GIN,Guinea,Sub-Saharan Africa (excluding high income),1000,kept,yes
+KEN,Kenya,Sub-Saharan Africa (excluding high income),1000,kept,yes
+LBR,Liberia,Sub-Saharan Africa (excluding high income),1001,kept,yes
+MDG,Madagascar,Sub-Saharan Africa (excluding high income),1000,kept,yes
+MWI,Malawi,Sub-Saharan Africa (excluding high income),1000,kept,yes
+MLI,Mali,Sub-Saharan Africa (excluding high income),1002,kept,yes
+MRT,Mauritania,Sub-Saharan Africa (excluding high income),1000,kept,yes
+MUS,Mauritius,Sub-Saharan Africa (excluding high income),1000,kept,yes
+MOZ,Mozambique,Sub-Saharan Africa (excluding high income),1008,kept,yes
+NAM,Namibia,Sub-Saharan Africa (excluding high income),1000,kept,yes
+NER,Niger,Sub-Saharan Africa (excluding high income),1000,kept,yes
+NGA,Nigeria,Sub-Saharan Africa (excluding high income),1000,kept,yes
+SEN,Senegal,Sub-Saharan Africa (excluding high income),1000,kept,yes
+SLE,Sierra Leone,Sub-Saharan Africa (excluding high income),1001,kept,yes
+ZAF,South Africa,Sub-Saharan Africa (excluding high income),1000,kept,yes
+TZA,Tanzania,Sub-Saharan Africa (excluding high income),1000,kept,yes
+TGO,Togo,Sub-Saharan Africa (excluding high income),1000,kept,yes
+UGA,Uganda,Sub-Saharan Africa (excluding high income),1000,kept,yes
+ZMB,Zambia,Sub-Saharan Africa (excluding high income),1000,kept,yes
+ZWE,Zimbabwe,Sub-Saharan Africa (excluding high income),1001,kept,yes
+AUS,Australia,High income,1000,side test only: high income,yes
+AUT,Austria,High income,1000,side test only: high income,yes
+BHR,Bahrain,High income,1015,side test only: high income,yes
+BEL,Belgium,High income,1002,side test only: high income,yes
+CAN,Canada,High income,1024,side test only: high income,yes
+CHL,Chile,High income,1000,side test only: high income,yes
+HRV,Croatia,High income,1000,side test only: high income,yes
+CYP,Cyprus,High income,1010,side test only: high income,yes
+CZE,Czechia,High income,1003,side test only: high income,yes
+DNK,Denmark,High income,1005,side test only: high income,yes
+EST,Estonia,High income,1006,side test only: high income,yes
+FIN,Finland,High income,1000,side test only: high income,yes
+FRA,France,High income,1000,side test only: high income,yes
+DEU,Germany,High income,1000,side test only: high income,yes
+GRC,Greece,High income,1004,side test only: high income,yes
+HKG,"Hong Kong SAR, China",High income,1006,side test only: high income,no
+HUN,Hungary,High income,1006,side test only: high income,yes
+ISL,Iceland,High income,500,side test only: high income,yes
+IRL,Ireland,High income,1000,side test only: high income,yes
+ISR,Israel,High income,1001,side test only: high income,yes
+ITA,Italy,High income,1001,side test only: high income,yes
+JPN,Japan,High income,1008,side test only: high income,yes
+KOR,"Korea, Rep.",High income,1003,side test only: high income,yes
+KWT,Kuwait,High income,1003,side test only: high income,yes
+LVA,Latvia,High income,1001,side test only: high income,yes
+LTU,Lithuania,High income,1012,side test only: high income,yes
+MLT,Malta,High income,1006,side test only: high income,yes
+NLD,Netherlands,High income,1004,side test only: high income,yes
+NZL,New Zealand,High income,1000,side test only: high income,yes
+NOR,Norway,High income,1007,side test only: high income,yes
+OMN,Oman,High income,1000,side test only: high income,yes
+PAN,Panama,High income,1010,side test only: high income,yes
+POL,Poland,High income,1003,side test only: high income,yes
+PRT,Portugal,High income,1001,side test only: high income,yes
+ROU,Romania,High income,1000,side test only: high income,yes
+SAU,Saudi Arabia,High income,1018,side test only: high income,yes
+SGP,Singapore,High income,1000,side test only: high income,yes
+SVK,Slovak Republic,High income,1001,side test only: high income,yes
+SVN,Slovenia,High income,1001,side test only: high income,yes
+ESP,Spain,High income,1000,side test only: high income,yes
+SWE,Sweden,High income,1004,side test only: high income,yes
+CHE,Switzerland,High income,1000,side test only: high income,yes
+TWN,"Taiwan, China",High income,1000,side test only: high income,no
+TTO,Trinidad and Tobago,High income,502,side test only: high income,yes
+GBR,United Kingdom,High income,1000,side test only: high income,yes
+USA,United States,High income,1000,side test only: high income,yes
+URY,Uruguay,High income,1000,side test only: high income,yes
